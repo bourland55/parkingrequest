@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_transform_entry">
+    <sys_transform_entry action="INSERT_OR_UPDATE">
+        <choice_action>create</choice_action>
+        <coalesce>false</coalesce>
+        <coalesce_case_sensitive>false</coalesce_case_sensitive>
+        <coalesce_empty_fields>false</coalesce_empty_fields>
+        <date_format>yyyy-MM-dd HH:mm:ss</date_format>
+        <map display_value="x_snc_xx_parking_0_facility_transform_map">d30f81363b2f5a10db9a118aa4e45a61</map>
+        <reference_value_field/>
+        <source_field>u_office_manager</source_field>
+        <source_script><![CDATA[answer = (function transformEntry(source) {
+
+	// Add your code here
+	return ""; // return the value to be put into the target field
+
+})(source);]]></source_script>
+        <source_table>x_snc_xx_parking_0_1739127937148</source_table>
+        <sys_class_name>sys_transform_entry</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:07:16</sys_created_on>
+        <sys_id>6b0f81763b2f5a10db9a118aa4e45ae1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>u_office_manager</sys_name>
+        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sys_transform_entry_6b0f81763b2f5a10db9a118aa4e45ae1</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 19:07:16</sys_updated_on>
+        <target_field>office_manager</target_field>
+        <target_table>x_snc_xx_parking_0_facility</target_table>
+        <use_source_script>false</use_source_script>
+    </sys_transform_entry>
+</record_update>

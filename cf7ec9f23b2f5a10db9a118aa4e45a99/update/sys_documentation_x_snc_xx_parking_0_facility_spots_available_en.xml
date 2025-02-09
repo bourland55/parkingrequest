@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="spots_available" label="Spots Available" language="en" table="x_snc_xx_parking_0_facility">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>spots_available</element>
+            <help/>
+            <hint/>
+            <label>Spots Available</label>
+            <language>en</language>
+            <name>x_snc_xx_parking_0_facility</name>
+            <plural>Spots Availables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 19:07:14</sys_created_on>
+            <sys_id>b20f41763b2f5a10db9a118aa4e45abb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Spots Available</sys_name>
+            <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_xx_parking_0_facility_spots_available_en</sys_update_name>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 19:07:14</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
