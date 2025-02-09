@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_view">
+    <sys_ui_view action="INSERT_OR_UPDATE">
+        <group/>
+        <hidden>false</hidden>
+        <name>workspace-xx-parking-request-management-0</name>
+        <roles/>
+        <sys_class_name>sys_ui_view</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:59:43</sys_created_on>
+        <sys_id>df0b19764eaf5a1071eafc3868672a55</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace XX Parking Request Management 0</sys_name>
+        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sys_ui_view_df0b19764eaf5a1071eafc3868672a55</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 19:59:43</sys_updated_on>
+        <title>Workspace XX Parking Request Management 0</title>
+        <user/>
+    </sys_ui_view>
+</record_update>

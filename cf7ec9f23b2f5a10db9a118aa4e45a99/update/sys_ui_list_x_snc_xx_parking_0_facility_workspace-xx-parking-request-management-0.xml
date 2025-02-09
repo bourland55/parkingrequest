@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_list parent="" relationship="" sys_domain="global" table="x_snc_xx_parking_0_facility" version="2" view="workspace-xx-parking-request-management-0">
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>name</element>
+            <list_id display_value="x_snc_xx_parking_0_facility" element="NULL" name="x_snc_xx_parking_0_facility" parent="NULL" relationship="NULL" sys_domain="global" view="df0b19764eaf5a1071eafc3868672a55">e72b95b63baf5a10db9a118aa4e45a85</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>0</position>
+            <sum>false</sum>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:15</sys_created_on>
+            <sys_id>a32b95b63baf5a10db9a118aa4e45a86</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:15</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>office_manager</element>
+            <list_id display_value="x_snc_xx_parking_0_facility" element="NULL" name="x_snc_xx_parking_0_facility" parent="NULL" relationship="NULL" sys_domain="global" view="df0b19764eaf5a1071eafc3868672a55">e72b95b63baf5a10db9a118aa4e45a85</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>1</position>
+            <sum>false</sum>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:15</sys_created_on>
+            <sys_id>a72b95b63baf5a10db9a118aa4e45a86</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:15</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>garage_operator_contact</element>
+            <list_id display_value="x_snc_xx_parking_0_facility" element="NULL" name="x_snc_xx_parking_0_facility" parent="NULL" relationship="NULL" sys_domain="global" view="df0b19764eaf5a1071eafc3868672a55">e72b95b63baf5a10db9a118aa4e45a85</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>2</position>
+            <sum>false</sum>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:15</sys_created_on>
+            <sys_id>a72b95b63baf5a10db9a118aa4e45ab8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:15</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>spots_available</element>
+            <list_id display_value="x_snc_xx_parking_0_facility" element="NULL" name="x_snc_xx_parking_0_facility" parent="NULL" relationship="NULL" sys_domain="global" view="df0b19764eaf5a1071eafc3868672a55">e72b95b63baf5a10db9a118aa4e45a85</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>3</position>
+            <sum>false</sum>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:15</sys_created_on>
+            <sys_id>ab2b95b63baf5a10db9a118aa4e45ab8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:15</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element/>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <name>x_snc_xx_parking_0_facility</name>
+            <parent/>
+            <position/>
+            <relationship/>
+            <sum>false</sum>
+            <sys_class_name>sys_ui_list</sys_class_name>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e72b95b63baf5a10db9a118aa4e45a85</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_snc_xx_parking_0_facility</sys_name>
+            <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+            <sys_update_name>sys_ui_list_x_snc_xx_parking_0_facility_workspace-xx-parking-request-management-0</sys_update_name>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:15</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace XX Parking Request Management 0" name="workspace-xx-parking-request-management-0">df0b19764eaf5a1071eafc3868672a55</view>
+            <view_name/>
+        </sys_ui_list>
+    </sys_ui_list>
+</record_update>

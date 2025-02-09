@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ais_search_profile">
+    <ais_search_profile action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>This is default AI Search profile for XX Parking Request Management</description>
+        <exclude_from_evaluation>false</exclude_from_evaluation>
+        <genius_result_assembly/>
+        <label>xx-parking-request-management Search Profile</label>
+        <name>x_snc_xx_parking_0_zixbad_search_profile</name>
+        <publish_id>fcdb82f8-b470-41fa-9ef3-bfcd6b3bc877</publish_id>
+        <qna_model_id>bert-qa-model-1.1.6</qna_model_id>
+        <state>PUBLISHED</state>
+        <sys_class_name>ais_search_profile</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:59:42</sys_created_on>
+        <sys_id>530b1976d8af5a10ddfa3f7c12156c5e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>xx-parking-request-management Search Profile</sys_name>
+        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>ais_search_profile_530b1976d8af5a10ddfa3f7c12156c5e</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-02-09 20:15:13</sys_updated_on>
+    </ais_search_profile>
+</record_update>
