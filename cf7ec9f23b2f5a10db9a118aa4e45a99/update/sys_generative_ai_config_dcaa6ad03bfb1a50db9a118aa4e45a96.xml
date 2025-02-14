@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <additional_configurations>{"skill_config_id":"a8aa6ad03bfb1a50db9a118aa4e45abc"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>9caa6ad03bfb1a50db9a118aa4e45a8a</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <max_tokens>1000</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic</model>
+        <name>Prompt name</name>
+        <parent/>
+        <prompt>## Role
+You are a data analyst or a parking administrator. Your task is to summarize all parking pass requests on the parking request table with the justification, start and end date, and parking pass type.
+
+## Context
+The parking request table that needs to be summarized: ' {{parking_request}} '
+
+## Instructions
+1. Access the parking request table provided in the context.
+2. Identify all parking pass requests that require summarization.
+3. For each request, extract the justification, start and end date, and parking pass type.
+4. Create a summary for each request including the justification, start and end date, and parking pass type.
+
+## Output
+The output should be a list of summaries for each parking pass request. Each summary should include the justification, start and end date, and parking pass type. The summaries should be concise, typically no more than a few sentences long, and should focus on the most important information. It should not include unnecessary details or redundant information.
+
+Example output:
+
+- Request ID: 12345
+  - Justification: Employee needs a parking pass for a new project.
+  - Start date: 2023-03-01
+  - End date: 2023-06-30
+  - Parking pass type: Monthly
+
+- Request ID: 67890
+  - Justification: Visitor needs a parking pass for a one-time event.
+  - Start date: 2023-04-15
+  - End date: 2023-04-15
+  - Parking pass type: Daily
+</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <request_tokens>15134</request_tokens>
+        <show_in_prompt_library>false</show_in_prompt_library>
+        <state>draft</state>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-14 17:38:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dcaa6ad03bfb1a50db9a118aa4e45a96</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>9caa6ad03bfb1a50db9a118aa4e45a8a</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sys_generative_ai_config_dcaa6ad03bfb1a50db9a118aa4e45a96</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-14 17:39:48</sys_updated_on>
+        <temperature>0.2</temperature>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>
