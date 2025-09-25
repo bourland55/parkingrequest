@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">332bd5b63baf5a10db9a118aa4e45aff</canvas>
+        <component display_value="Process Mining - Map">fae2251857efe4b8a1b23fa30ee0f9b0</component>
+        <component_props>{"projectId":"96a4cdcc3bf75650db9a118aa4e45ac5","diagramType":"process","nodePercentage":100,"enableCaseFollowSimulation":false,"showHeader":true,"showHeaderSeparator":false,"showBorder":true,"diagramColorConfiguration":{"pill":{"nameStroke":"","valueStroke":"","startEndActivityBorder":"","startEndActivityFill":"","fill":"","border":"","hoverBorder":"","hoverFill":"","selectedFill":"","selectedBorder":""},"link":{"defaultStroke":"","valueShapeFill":"","valueStroke":"","selectedStroke":"","selectedValueShapeFill":"","hoverStroke":""},"tooltip":{"background":"","textStroke":""},"informationPanel":{"bodyBackground":"","headerBackground":"","headerPrimaryTextColor":"","headerSecondaryTextColor":"","metricSecondaryColor":"","sectionTitleColor":"","closeButton":"","actionButtonVariant":{"primary":false,"primary-positive":false,"primary-negative":false,"secondary":false,"secondary-positive":false,"secondary-negative":false,"tertiary":false}}},"followFilters":true,"filterConfigurations":"@state.parFilters","processGraphOrientation":"vertical","showNodeArcPopupActions":true,"id":"edgePercentage","value":75,"propLabel":"Connections (%)","edgePercentage":75}</component_props>
+        <h>26</h>
+        <name/>
+        <stored_component/>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 22:08:45</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b198f17e3ba39a10db9a118aa4e45a2c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>par_dashboard_widget_b198f17e3ba39a10db9a118aa4e45a2c</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-13 15:41:45</sys_updated_on>
+        <visualization/>
+        <w>17</w>
+        <widget_props/>
+        <x>0</x>
+        <y>3</y>
+    </par_dashboard_widget>
+</record_update>

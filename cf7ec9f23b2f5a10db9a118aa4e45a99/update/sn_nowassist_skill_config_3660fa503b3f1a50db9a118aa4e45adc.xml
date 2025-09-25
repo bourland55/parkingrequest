@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_nowassist_skill_config">
+    <sn_nowassist_skill_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <description><![CDATA[summarize a parking request record on the parking request table]]></description>
+        <edited_in_nask>false</edited_in_nask>
+        <in_product_active>false</in_product_active>
+        <in_product_roles/>
+        <internal_name>craigs_summary.3660fa503b3f1a50db9a118aa4e45adc</internal_name>
+        <is_template>false</is_template>
+        <name>Craigs Summary</name>
+        <nap_skill_applicability display_value="Craigs Summary">7713b2183b3f1a50db9a118aa4e45a73</nap_skill_applicability>
+        <order>100</order>
+        <parent/>
+        <skill_family display_value="Summary of Parking Pass">0f137ad43b3f1a50db9a118aa4e45a35</skill_family>
+        <skill_id>6260761c3bfb1a50db9a118aa4e45a6d</skill_id>
+        <skill_table>sys_one_extend_capability</skill_table>
+        <state>1</state>
+        <success_message/>
+        <sys_class_name>sn_nowassist_skill_config</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-14 18:03:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>3660fa503b3f1a50db9a118aa4e45adc</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>Craigs Summary</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sn_nowassist_skill_config_3660fa503b3f1a50db9a118aa4e45adc</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-09-17 15:12:23</sys_updated_on>
+    </sn_nowassist_skill_config>
+    <sys_translated_text action="delete_multiple" query="documentkey=3660fa503b3f1a50db9a118aa4e45adc"/>
+</record_update>

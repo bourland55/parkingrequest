@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <access/>
+        <actions_access>false</actions_access>
+        <alter_access>false</alter_access>
+        <caller_access/>
+        <client_scripts_access>false</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>false</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_df_table>false</is_df_table>
+        <is_document_table>false</is_document_table>
+        <is_extendable>false</is_extendable>
+        <label>Parking Request Data Mapping</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_snc_xx_parking_0_ihub_import_585f45763b2f5a10db9a118aa4e45a4a</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class display_value="Import Set Row" name="sys_import_set_row">9c5c14c02b03121052aefed2ce91bf3a</super_class>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:11:48</sys_created_on>
+        <sys_id>e510d57e3be75a108f8413c5e4e45ac3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Xx Parking 0 Ihub Import 585f45763b2f5a10db9a118aa4e45a4a</sys_name>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sys_db_object_e510d57e3be75a108f8413c5e4e45ac3</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 19:11:48</sys_updated_on>
+        <update_access>false</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+</record_update>

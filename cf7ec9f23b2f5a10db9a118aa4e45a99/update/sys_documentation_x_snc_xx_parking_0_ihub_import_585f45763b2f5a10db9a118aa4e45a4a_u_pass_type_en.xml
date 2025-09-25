@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="u_pass_type" label="Pass Type" language="en" table="x_snc_xx_parking_0_ihub_import_585f45763b2f5a10db9a118aa4e45a4a">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>u_pass_type</element>
+            <help/>
+            <hint/>
+            <label>Pass Type</label>
+            <language>en</language>
+            <name>x_snc_xx_parking_0_ihub_import_585f45763b2f5a10db9a118aa4e45a4a</name>
+            <plural>Pass Types</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 19:11:48</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Pass Type</sys_name>
+            <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+            <sys_update_name>sys_documentation_x_snc_xx_parking_0_ihub_import_585f45763b2f5a10db9a118aa4e45a4a_u_pass_type_en</sys_update_name>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 19:11:48</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

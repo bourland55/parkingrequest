@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_nowassist_skill_family">
+    <sn_nowassist_skill_family action="INSERT_OR_UPDATE">
+        <category>custom</category>
+        <description/>
+        <image_url>images/custom-feature-image.svg</image_url>
+        <name>Summary of Parking Pass</name>
+        <order>100</order>
+        <parent display_value="Other">a5efaf1c93764210aa5730f16489186d</parent>
+        <preview_image>images/custom-feature-background-image.svg</preview_image>
+        <sub_title/>
+        <sys_class_name>sn_nowassist_skill_family</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-14 18:15:19</sys_created_on>
+        <sys_id>0f137ad43b3f1a50db9a118aa4e45a35</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Summary of Parking Pass</sys_name>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sn_nowassist_skill_family_0f137ad43b3f1a50db9a118aa4e45a35</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-14 18:15:19</sys_updated_on>
+        <type>feature</type>
+    </sn_nowassist_skill_family>
+    <sys_translated_text action="delete_multiple" query="documentkey=0f137ad43b3f1a50db9a118aa4e45a35"/>
+</record_update>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_snc_xx_parking_0_parking_request" version="2" view="workspace-xx-parking-request-management-0">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Parking Request - Workspace XX Parking Request Management 0" name="x_snc_xx_parking_0_parking_request" related_list="NULL" sys_domain="global" view="df0b19764eaf5a1071eafc3868672a55">1f2b95b63baf5a10db9a118aa4e45a2d</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>sysapproval_approver.sysapproval</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:14</sys_created_on>
+            <sys_id>132b95b63baf5a10db9a118aa4e45a2f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:14</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Parking Request - Workspace XX Parking Request Management 0</calculated_name>
+            <filter/>
+            <name>x_snc_xx_parking_0_parking_request</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>david.bourland</sys_created_by>
+            <sys_created_on>2025-02-09 20:00:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1f2b95b63baf5a10db9a118aa4e45a2d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Parking Request - Workspace XX Parking Request Management 0</sys_name>
+            <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+            <sys_update_name>sys_ui_related_x_snc_xx_parking_0_parking_request_workspace-xx-parking-request-management-0</sys_update_name>
+            <sys_updated_by>david.bourland</sys_updated_by>
+            <sys_updated_on>2025-02-09 20:00:14</sys_updated_on>
+            <sys_user/>
+            <view display_value="Workspace XX Parking Request Management 0" name="workspace-xx-parking-request-management-0">df0b19764eaf5a1071eafc3868672a55</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

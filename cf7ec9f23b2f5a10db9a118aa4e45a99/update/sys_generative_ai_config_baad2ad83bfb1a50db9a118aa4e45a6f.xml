@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_generative_ai_config">
+    <sys_generative_ai_config action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <additional_configurations>{"skill_config_id":"03ad2ad83bfb1a50db9a118aa4e45a9e"}</additional_configurations>
+        <ai_suggested>false</ai_suggested>
+        <definition>b2ad2ad83bfb1a50db9a118aa4e45a40</definition>
+        <definition_table>sys_one_extend_capability_definition</definition_table>
+        <max_tokens>1000</max_tokens>
+        <min_word_count>-1</min_word_count>
+        <model>llm_generic</model>
+        <name>PP2</name>
+        <parent/>
+        <prompt>Note to user: This is a sample prompt. Before running this prompt, please add a skill input of type "Record" and choose Incident table.
+
+You are a customer service representative. Summarize the below incident in no more than 250 words.
+The summary should only contain two sections "Issue" and "Priority".
+
+You are optionally given the following details from the incident:
+Incident SHORT_DESCRIPTION: {{incident.short_description}}
+Incident DESCRIPTION: {{incident.description}}
+Incident PRIORITY: {{incident.priority}}
+## Role
+You are a parking request analyst. Your task is to summarize the parking request record in the parking request table. You will need to extract the key points from the record, including the request type, location, time, and any additional details provided.
+
+## Context
+The parking request record that needs to be summarized: '{{insert_your_input_here}}'
+
+## Instructions
+1. Review the parking request record provided in the context.
+2. Identify the type of parking request, such as a permit application, a complaint, or a maintenance request.
+3. Note the location of the request, including the specific parking lot or garage if applicable.
+4. Record the time or date of the request, if provided.
+5. Summarize any additional details or comments provided in the record, such as the reason for the request or the specific issue being reported.
+
+## Output
+The output should be a brief summary of the parking request record. The summary should include the type of request, location, time, and any notable details. It should be concise, typically no more than a few sentences long, and should focus on the most important information. It should not include unnecessary details or redundant information.
+</prompt>
+        <prompt_template_role>user</prompt_template_role>
+        <request_tokens>15134</request_tokens>
+        <show_in_prompt_library>false</show_in_prompt_library>
+        <state>draft</state>
+        <sys_class_name>sys_generative_ai_config</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-14 17:51:32</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>baad2ad83bfb1a50db9a118aa4e45a6f</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>b2ad2ad83bfb1a50db9a118aa4e45a40</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sys_generative_ai_config_baad2ad83bfb1a50db9a118aa4e45a6f</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-14 17:54:39</sys_updated_on>
+        <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
+        <version>1</version>
+    </sys_generative_ai_config>
+</record_update>

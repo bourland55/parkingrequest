@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item display_value="Parking Request">2f2199ba3b2f5a10db9a118aa4e45abe</catalog_item>
+        <catalog_variable>IO:09f299fa3b2f5a10db9a118aa4e45a3d</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:26:21</sys_created_on>
+        <sys_id>7e63d9323b6f5a10db9a118aa4e45a06</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>start_and_end_dates</sys_name>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_7e63d9323b6f5a10db9a118aa4e45a06</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 19:26:21</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Make 'start_and_end_dates' mandatory &amp; visible depending on 'pass_type'">c553d5323b6f5a10db9a118aa4e45a51</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>start_and_end_dates</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=7e63d9323b6f5a10db9a118aa4e45a06"/>
+</record_update>

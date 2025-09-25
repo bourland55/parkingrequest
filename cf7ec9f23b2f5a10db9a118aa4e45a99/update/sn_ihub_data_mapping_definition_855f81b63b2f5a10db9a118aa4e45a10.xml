@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sn_ihub_data_mapping_definition">
+    <sn_ihub_data_mapping_definition action="INSERT_OR_UPDATE">
+        <integration_table>sys_data_source</integration_table>
+        <published_source_structure display_value="ih_import_FD895f81b6922f5a1050ba21176e0f580e">4d5f81b63b2f5a10db9a118aa4e45a0e</published_source_structure>
+        <record_id>d05f45763b2f5a10db9a118aa4e45a4c</record_id>
+        <source_structure display_value="ih_import_FD895f81b6922f5a1050ba21176e0f580e">4d5f81b63b2f5a10db9a118aa4e45a0e</source_structure>
+        <sys_class_name>sn_ihub_data_mapping_definition</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:08:28</sys_created_on>
+        <sys_id>855f81b63b2f5a10db9a118aa4e45a10</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sn_ihub_data_mapping_definition_855f81b63b2f5a10db9a118aa4e45a10</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 19:08:31</sys_updated_on>
+    </sn_ihub_data_mapping_definition>
+</record_update>

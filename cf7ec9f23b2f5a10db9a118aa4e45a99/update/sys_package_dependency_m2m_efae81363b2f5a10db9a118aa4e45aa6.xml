@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="System Import Sets" source="com.glide.system_import_set">474c50c02b03121052aefed2ce91bfb9</dependency>
+        <min_version>1.0.0</min_version>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:05:38</sys_created_on>
+        <sys_id>efae81363b2f5a10db9a118aa4e45aa6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 19:05:38</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
