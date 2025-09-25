@@ -51,6 +51,7 @@ and then also tell us a good elephant joke</prompt>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-18 18:19:44</sys_updated_on>
         <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
         <version>2</version>
     </sys_generative_ai_config>
 </record_update>
