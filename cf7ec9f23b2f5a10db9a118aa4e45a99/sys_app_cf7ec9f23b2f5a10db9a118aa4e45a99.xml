@@ -22,7 +22,7 @@
         <runtime_access_tracking>permissive</runtime_access_tracking>
         <scope>x_snc_xx_parking_0</scope>
         <scoped_administration>false</scoped_administration>
-        <short_description/>
+        <short_description>This application manages parking requests, storing information about requests, including license plate numbers, dates, and justifications, as well as mapping data for parking passes and details about parking facilities, such as their name, contact details, and available spots. It facilitates the management of parking requests and assignments.</short_description>
         <source>x_snc_xx_parking_0</source>
         <store_correlation_id/>
         <store_url/>
@@ -32,9 +32,9 @@
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:04:47</sys_created_on>
         <sys_id>cf7ec9f23b2f5a10db9a118aa4e45a99</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_updated_by>david.bourland</sys_updated_by>
-        <sys_updated_on>2025-02-14 19:53:18</sys_updated_on>
+        <sys_updated_on>2025-09-25 17:53:29</sys_updated_on>
         <template/>
         <trackable>true</trackable>
         <uninstall_blocked>false</uninstall_blocked>
