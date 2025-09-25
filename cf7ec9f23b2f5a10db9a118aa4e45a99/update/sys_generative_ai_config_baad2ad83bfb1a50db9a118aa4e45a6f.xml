@@ -48,13 +48,14 @@ The output should be a brief summary of the parking request record. The summary 
         <sys_mod_count>3</sys_mod_count>
         <sys_name>b2ad2ad83bfb1a50db9a118aa4e45a40</sys_name>
         <sys_overrides/>
-        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
         <sys_policy/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
         <sys_update_name>sys_generative_ai_config_baad2ad83bfb1a50db9a118aa4e45a6f</sys_update_name>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-14 17:54:39</sys_updated_on>
         <temperature>0.2</temperature>
+        <thinking_tokens>0</thinking_tokens>
         <version>1</version>
     </sys_generative_ai_config>
 </record_update>

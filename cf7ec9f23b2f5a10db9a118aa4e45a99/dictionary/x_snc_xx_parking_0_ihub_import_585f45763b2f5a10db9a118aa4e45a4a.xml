@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e510d57e3be75a108f8413c5e4e45ac3" extends="sys_import_set_row" label="Parking Request Data Mapping" max_length="40" name="x_snc_xx_parking_0_ihub_import_585f45763b2f5a10db9a118aa4e45a4a" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Description" label="Description" max_length="101" name="u_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Pass Type" label="Pass Type" max_length="40" name="u_pass_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Start Date" label="Start Date" max_length="40" name="u_start_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Opened by" label="Opened by" max_length="40" name="u_opened_by" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Facility" label="Facility" max_length="40" name="u_facility" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=State" label="State" max_length="40" name="u_state" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=License Plate Number" label="License Plate Number" max_length="40" name="u_license_plate_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Assigned to" label="Assigned to" max_length="40" name="u_assigned_to" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Priority" label="Priority" max_length="40" name="u_priority" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Opened" label="Opened" max_length="40" name="u_opened" type="glide_date_time"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Short description" label="Short description" max_length="40" name="u_short_description" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Justification" label="Justification" max_length="40" name="u_justification" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=End Date" label="End Date" max_length="40" name="u_end_date" type="glide_date"/>
+    </element>
+</database>

@@ -10,9 +10,9 @@
         <sys_id>a5a455363b6f5a10db9a118aa4e45a92</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_name>___$y$t3m_bu1163r___-00e0ba2032a3007110a9a8caa2241e61-default</sys_name>
-        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
         <sys_policy/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
         <sys_update_name>one_api_service_plan_a5a455363b6f5a10db9a118aa4e45a92</sys_update_name>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-09 19:31:43</sys_updated_on>

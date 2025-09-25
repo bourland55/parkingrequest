@@ -14,6 +14,7 @@
         <delete_roles/>
         <delivery_plan/>
         <description/>
+        <disable_initial_slot_fill>false</disable_initial_slot_fill>
         <display_title>false</display_title>
         <do_not_select_first>false</do_not_select_first>
         <dynamic_default_value/>
@@ -35,8 +36,10 @@
 <ul style="list-style-position: inside;"><li>Designed for short-term parking needs, such as visitors, contractors, or event attendees.</li><li>Application may require specifying the purpose, duration, and vehicle details.</li><li>Valid for a limited period, ranging from a few hours to a few days or weeks.</li><li>Expiry is clearly stated on the pass.</li><li>Limited to specific parking zones or visitor areas.</li><li>Does not grant privileges like reserved spots unless explicitly stated.</li><li>Paper pass or temporary sticker must be displayed or registered as directed, often with clear visibility on the dashboard or rearview mirror.</li><li>Strictly for the assigned duration and location.</li><li>Non-transferable between individuals or vehicles.</li><li>Unauthorized use or overstaying may lead to penalties or towing.</li></ul>]]></instructions>
         <layout>normal</layout>
         <list_table/>
+        <lookup_dependent_question/>
         <lookup_label/>
         <lookup_price/>
+        <lookup_source/>
         <lookup_table/>
         <lookup_unique>false</lookup_unique>
         <lookup_value/>
@@ -85,9 +88,9 @@
         <sys_id>f7129d3e3b2f5a10db9a118aa4e45a7a</sys_id>
         <sys_mod_count>2</sys_mod_count>
         <sys_name>What type of Parking Pass</sys_name>
-        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
         <sys_policy/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
         <sys_update_name>item_option_new_f7129d3e3b2f5a10db9a118aa4e45a7a</sys_update_name>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-09 19:24:22</sys_updated_on>

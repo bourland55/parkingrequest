@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" db_object_id="220f41763b2f5a10db9a118aa4e45a7d" label="Facility" max_length="40" name="x_snc_xx_parking_0_facility" text_index="true" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Garage Operator Contact" max_length="40" name="garage_operator_contact" type="string"/>
+        <element attributes="edge_encryption_enabled=true" display="true" label="Name" max_length="40" name="name" type="string"/>
+        <element label="Spots Available" max_length="40" name="spots_available" type="integer"/>
+        <element attributes="encode_utf8=false" label="Office Manager" max_length="32" name="office_manager" reference="sys_user" type="reference"/>
+        <index name="index">
+            <element name="office_manager"/>
+        </index>
+    </element>
+</database>

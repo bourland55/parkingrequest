@@ -9,11 +9,13 @@
         <end_date/>
         <language>en</language>
         <name>TEST</name>
+        <owner/>
         <set_signing_order>true</set_signing_order>
         <signing_type>servicenow_sign</signing_type>
         <source_template/>
         <start_date/>
         <state>draft</state>
+        <storage_destination>attachment</storage_destination>
         <sys_class_name>sn_doc_pdf_template</sys_class_name>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-27 17:51:12</sys_created_on>
@@ -42,13 +44,13 @@
         <image_width/>
         <size_bytes>528776</size_bytes>
         <size_compressed>510917</size_compressed>
-        <state>pending</state>
+        <state>available</state>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-27 17:51:36</sys_created_on>
         <sys_id>e65a61ec3b4026108f8413c5e4e45ab6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>david.bourland</sys_updated_by>
-        <sys_updated_on>2025-02-27 17:51:36</sys_updated_on>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-02-27 17:51:37</sys_updated_on>
         <table_name>ZZ_YYsn_doc_pdf_template</table_name>
         <table_sys_id>d7a9a1ec3b4026108f8413c5e4e45a18</table_sys_id>
     </sys_attachment>

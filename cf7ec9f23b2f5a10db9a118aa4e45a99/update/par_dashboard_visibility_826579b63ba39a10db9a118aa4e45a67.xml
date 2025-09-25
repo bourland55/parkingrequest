@@ -11,9 +11,9 @@
         <sys_mod_count>0</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
-        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
         <sys_policy/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
         <sys_update_name>par_dashboard_visibility_826579b63ba39a10db9a118aa4e45a67</sys_update_name>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-09 21:54:51</sys_updated_on>

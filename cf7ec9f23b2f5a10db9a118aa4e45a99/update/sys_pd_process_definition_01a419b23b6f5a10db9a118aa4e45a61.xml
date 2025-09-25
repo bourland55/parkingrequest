@@ -8,59 +8,35 @@
         <label>Parking Request Review Process</label>
         <name>parking_request_review_process</name>
         <now_assist_prompt>Create a playbook. There are 4 stages: First is Approval, Print Pass, Update Operator, then Complete Request happens at the end. After approval is complete, Print Pass and Update Operator can happen in parallel. Within Approval, first the submitting employee's manager needs to approve the access request, then the submitting employees department head approves the request. In Print Pass 3 things happen one after the other: first a pass needs to be printed, then the employee needs to be notified, then wait for employee pickup. In Update Operator an email needs to be sent to the operator, then wait for confirmation the operator has processed the new parking request. In Complete Request the park request record needs to be marked complete</now_assist_prompt>
+        <permission/>
         <process_type/>
         <restartable>RESTARTABLE_FALSE</restartable>
         <run_on_pad_engine>false</run_on_pad_engine>
+        <run_strategy>run_once</run_strategy>
+        <run_strategy_on_process_definition>false</run_strategy_on_process_definition>
         <schema_version>2</schema_version>
         <snapshot display_value="parking_request_review_process">d05991723baf5a10db9a118aa4e45a12</snapshot>
         <start_non_blocking>true</start_non_blocking>
         <status>published</status>
+        <sync_state>COMPLETE</sync_state>
+        <synced_on/>
         <sys_class_name>sys_pd_process_definition</sys_class_name>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
         <sys_id>01a419b23b6f5a10db9a118aa4e45a61</sys_id>
         <sys_mod_count>1</sys_mod_count>
         <sys_name>Parking Request Review Process</sys_name>
-        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
         <sys_policy/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
         <sys_update_name>sys_pd_process_definition_01a419b23b6f5a10db9a118aa4e45a61</sys_update_name>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-09 20:51:02</sys_updated_on>
         <view_type>DIAGRAM</view_type>
     </sys_pd_process_definition>
     <sys_translated_text action="delete_multiple" query="documentkey=01a419b23b6f5a10db9a118aa4e45a61"/>
-    <sys_pd_process_definition action="INSERT_OR_UPDATE">
-        <access>public</access>
-        <active>true</active>
-        <description>Create a playbook</description>
-        <designer_state>{"diagram":{"hiddenElements":{"edges":{}}}}</designer_state>
-        <engine_major_version/>
-        <label>Parking Request Review Process</label>
-        <name>parking_request_review_process</name>
-        <now_assist_prompt>Create a playbook. There are 4 stages: First is Approval, Print Pass, Update Operator, then Complete Request happens at the end. After approval is complete, Print Pass and Update Operator can happen in parallel. Within Approval, first the submitting employee's manager needs to approve the access request, then the submitting employees department head approves the request. In Print Pass 3 things happen one after the other: first a pass needs to be printed, then the employee needs to be notified, then wait for employee pickup. In Update Operator an email needs to be sent to the operator, then wait for confirmation the operator has processed the new parking request. In Complete Request the park request record needs to be marked complete</now_assist_prompt>
-        <process_type/>
-        <restartable>RESTARTABLE_FALSE</restartable>
-        <run_on_pad_engine>false</run_on_pad_engine>
-        <schema_version>2</schema_version>
-        <snapshot display_value="parking_request_review_process">d05991723baf5a10db9a118aa4e45a12</snapshot>
-        <start_non_blocking>true</start_non_blocking>
-        <status>published</status>
-        <sys_class_name>sys_pd_process_definition</sys_class_name>
-        <sys_created_by>david.bourland</sys_created_by>
-        <sys_created_on>2025-02-09 19:32:20</sys_created_on>
-        <sys_id>01a419b23b6f5a10db9a118aa4e45a61</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_name>Parking Request Review Process</sys_name>
-        <sys_package display_value="XX Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
-        <sys_policy/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
-        <sys_update_name>sys_pd_process_definition_01a419b23b6f5a10db9a118aa4e45a61</sys_update_name>
-        <sys_updated_by>david.bourland</sys_updated_by>
-        <sys_updated_on>2025-02-09 20:51:02</sys_updated_on>
-        <view_type>DIAGRAM</view_type>
-    </sys_pd_process_definition>
-    <sys_translated_text action="delete_multiple" query="documentkey=01a419b23b6f5a10db9a118aa4e45a61"/>
+    <sys_pd_process_input action="delete_multiple" query="model=01a419b23b6f5a10db9a118aa4e45a61"/>
+    <sys_pd_process_output action="delete_multiple" query="model=01a419b23b6f5a10db9a118aa4e45a61"/>
     <sys_pd_lane action="delete_multiple" query="process_definition=01a419b23b6f5a10db9a118aa4e45a61^sys_idNOT IN33a419363b6f5a10db9a118aa4e45a5c,f3a419363b6f5a10db9a118aa4e45a5c,f7a419363b6f5a10db9a118aa4e45a5c,bba419363b6f5a10db9a118aa4e45a5c"/>
     <sys_pd_lane action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -70,10 +46,15 @@
         <lane_condition/>
         <name>approval</name>
         <order>1</order>
+        <permission/>
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="Immediately">b823830967fc41ddb84959d97897b1ae</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
         <sys_id>33a419363b6f5a10db9a118aa4e45a5c</sys_id>
@@ -92,10 +73,15 @@
         <lane_condition/>
         <name>print_pass</name>
         <order>2</order>
+        <permission/>
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Lanes">7407ca1ac3e02110f1f504186e40dd50</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
         <sys_id>f3a419363b6f5a10db9a118aa4e45a5c</sys_id>
@@ -128,10 +114,15 @@
         <lane_condition/>
         <name>update_operator</name>
         <order>3</order>
+        <permission/>
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Lanes">7407ca1ac3e02110f1f504186e40dd50</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
         <sys_id>f7a419363b6f5a10db9a118aa4e45a5c</sys_id>
@@ -164,10 +155,15 @@
         <lane_condition/>
         <name>complete_request</name>
         <order>4</order>
+        <permission/>
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Lanes">7407ca1ac3e02110f1f504186e40dd50</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
         <sys_id>bba419363b6f5a10db9a118aa4e45a5c</sys_id>
@@ -192,14 +188,22 @@
         <value>f3a419363b6f5a10db9a118aa4e45a5c,f7a419363b6f5a10db9a118aa4e45a5c</value>
         <variable display_value="Lanes">9a070e1ac3e02110f1f504186e40ddd2</variable>
     </sys_variable_value>
+    <sys_pd_timer_attributes action="delete_multiple" query="process_definition=01a419b23b6f5a10db9a118aa4e45a61"/>
     <sys_pd_activity action="delete_multiple" query="process_definition=01a419b23b6f5a10db9a118aa4e45a61^sys_idNOT IN32b75d1032b7909032b7728032b7ae90,37a419363b6f5a10db9a118aa4e45a5c,3ba419363b6f5a10db9a118aa4e45a5c,73a419363b6f5a10db9a118aa4e45a5c,120c3701201c101209540120e9c0120b,b3a419363b6f5a10db9a118aa4e45a5c,c3ad70c3b4d0c3d5e0c3c9d0c31020c3,da7ea10da76b40da74b40da74210da72"/>
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
-        <activity_definition display_value="Automated Update Record">569b840c1bbf0010affd0e55cc4bcbac</activity_definition>
+        <activity_definition display_value="Update Record">569b840c1bbf0010affd0e55cc4bcbac</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description/>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Mark Request Complete</label>
@@ -210,7 +214,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="Immediately">ef8ab8c0a3f04bceb117263f51401070</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:50:54</sys_created_on>
@@ -1094,10 +1102,17 @@
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
         <activity_definition display_value="Instruction">b0c35e2b1b630010affd0e55cc4bcbca</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description>Print the parking pass for employee pickup</description>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Print_Pass</label>
@@ -1108,7 +1123,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="Immediately">ef8ab8c0a3f04bceb117263f51401070</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
@@ -1499,11 +1518,18 @@
     </sys_element_mapping>
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
-        <activity_definition display_value="Send Email">caee4d471b0c1010affd0e55cc4bcbaf</activity_definition>
+        <activity_definition display_value="Email Form">caee4d471b0c1010affd0e55cc4bcbaf</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description>Send an email to the operator</description>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Send_Email_to_Operator</label>
@@ -1514,7 +1540,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="Immediately">ef8ab8c0a3f04bceb117263f51401070</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:21</sys_created_on>
@@ -3005,11 +3035,18 @@
     </sys_element_mapping>
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
-        <activity_definition display_value="Request Ad Hoc Approval">b54fdecb1b130150db4bba63cc4bcb58</activity_definition>
+        <activity_definition display_value="Ask For Ad Hoc Approval">b54fdecb1b130150db4bba63cc4bcb58</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description>Manager approves the access request</description>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Manager_Approval</label>
@@ -3020,7 +3057,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="Immediately">ef8ab8c0a3f04bceb117263f51401070</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
@@ -3684,10 +3725,17 @@
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
         <activity_definition display_value="Instruction">b0c35e2b1b630010affd0e55cc4bcbca</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description>Wait until you receive confirmation from the parking facility operator that they have processed the request</description>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Wait for Operator Confirmation</label>
@@ -3698,7 +3746,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Activities">7abaf173c35101102a86cb03b940dd62</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:50:22</sys_created_on>
@@ -4201,11 +4253,18 @@
     </sys_element_mapping>
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
-        <activity_definition display_value="Request Ad Hoc Approval">b54fdecb1b130150db4bba63cc4bcb58</activity_definition>
+        <activity_definition display_value="Ask For Ad Hoc Approval">b54fdecb1b130150db4bba63cc4bcb58</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description>Department head approves the request</description>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Department_Head_Approval</label>
@@ -4216,7 +4275,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Activities">7abaf173c35101102a86cb03b940dd62</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:32:20</sys_created_on>
@@ -4907,11 +4970,18 @@
     </sys_element_mapping>
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
-        <activity_definition display_value="Send Email">caee4d471b0c1010affd0e55cc4bcbaf</activity_definition>
+        <activity_definition display_value="Email Form">caee4d471b0c1010affd0e55cc4bcbaf</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description/>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Send Email</label>
@@ -4922,7 +4992,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Activities">7abaf173c35101102a86cb03b940dd62</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:46:47</sys_created_on>
@@ -6186,10 +6260,17 @@
     <sys_pd_activity action="INSERT_OR_UPDATE">
         <active>true</active>
         <activity_definition display_value="Instruction">b0c35e2b1b630010affd0e55cc4bcbca</activity_definition>
+        <ai_agent_execution_mode/>
+        <ai_agent_obj_additional_detail/>
+        <ai_agent_objective/>
+        <ai_agent_run_as>playbook_user</ai_agent_run_as>
+        <ai_agent_run_with_roles/>
+        <ai_agent_user/>
         <condition_to_run/>
         <derivative_order/>
         <derivative_parent/>
         <description>Mark this step complete once employee has picked up their parking pass</description>
+        <enable_ai_agent>false</enable_ai_agent>
         <inputs/>
         <inputs/>
         <label>Wait for Pickup</label>
@@ -6200,7 +6281,11 @@
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <restart_rule>RUN_ONLY_ONCE</restart_rule>
         <start_rule display_value="After Activities">7abaf173c35101102a86cb03b940dd62</start_rule>
+        <start_rule_name/>
         <start_rule_vars/>
+        <starts_after_activities/>
+        <starts_after_branches/>
+        <starts_after_lanes/>
         <swim_lane/>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:49:07</sys_created_on>
@@ -6776,6 +6861,8 @@
         <sys_created_on>2025-02-09 19:52:07</sys_created_on>
         <sys_id>dc5991723baf5a10db9a118aa4e45a13</sys_id>
     </sys_pd_snapshot_chunk>
+    <sys_pd_snapshot_input action="delete_multiple" query="model=d05991723baf5a10db9a118aa4e45a12"/>
+    <sys_pd_snapshot_output action="delete_multiple" query="model=d05991723baf5a10db9a118aa4e45a12"/>
     <sys_flow_compiled_flow action="delete_multiple" query="sys_id=545991727aaf5a10f342c0b69bb2df15^sys_idNOT IN545991727aaf5a10f342c0b69bb2df15"/>
     <sys_flow_compiled_flow action="INSERT_OR_UPDATE">
         <parent_snapshot_id/>
@@ -6788,7 +6875,7 @@
     <sys_flow_compiled_flow_chunk action="delete_multiple" query="document_id=545991727aaf5a10f342c0b69bb2df15^sys_idNOT IN9c5991723baf5a10db9a118aa4e45a16,145991723baf5a10db9a118aa4e45a16,d85991723baf5a10db9a118aa4e45a15,585991723baf5a10db9a118aa4e45a16"/>
     <sys_flow_compiled_flow_chunk action="INSERT_OR_UPDATE">
         <data>H4sIAAAAAAAA/zXNMQqAMAyF4bt09gTORXBw6gmCTTUQmxKjDuLdLZSuH//jvS6xPB4NiN2YL+bByY2qFHGBUihvnVcphHFSObrscHowCKYIFRPwibUD5joLtcdetpNEmYwkz7H59wOUb/OmfgAAAA==</data>
-        <document_id display_value="Created 2025-02-09 11:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
+        <document_id display_value="Created 02-09-2025 13:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
         <field>flow_config_param</field>
         <length>152</length>
         <position>0</position>
@@ -6798,7 +6885,7 @@
     </sys_flow_compiled_flow_chunk>
     <sys_flow_compiled_flow_chunk action="INSERT_OR_UPDATE">
         <data>H4sIAAAAAAAA/+VbbW+kNhD+L6gfVzkMmJd8apKL1JXuJUrSSlVVWYNtcuhYoMDmuoruv9fmLRswG9jCdZV+WW/smbHXz+OZMUOetCBKvl1HfMPjItfO/3jS8mSbUb5m2rmWQvY1jB9Ixv/a8rwQ7WPIv5E0SyjPc21Vy36CDR8v/WtY2tYRWMjzDdO3AwxIZ74HCLkAFrcw2KiVv4hCECvTsiQpRKeYRSz1bn8o3kbRSit2qVzFzcV7cnP7+er67k6aoEnZSwOHUy8QsxmK2TxPiG7CeB3nRbalRZjEco266IS/O53INVcaz7Iku4fsgRfN9ELyWvaqxDOeJlkh9madaOdPWhinW6H39H2lJdui/c54ANuo+Nx2fX+2ehVxiLfp4Fr64xLMP1damK9/uSt4qp0HEOVcdHzJn//8vnqBN6QCrEeIusj2+msMTVNiaNpqDDHtYdgYIiM0FUA3HNiD+sPFp+t/i7OhwtnCU2CW0kuh3K5kXpB/ygvIiiGoO6M14K6OPYRNg9pQbq8OzMe+6zPOLA+BOQh4ZY6M0FfBPoU2e9y4uLpf/7a+/30RfiBjkhswFvQCxqz82EAMDzwjQ85gcLzmiDPVKXQNkhEWTpAlyFTRxJgULYwFg4Uxb6xgXGBQyLSBfOHABunyqlxNG38qbYYMkxGWTpA+hqWij2lNoY+UXoo+7UpmjkI8ZoMxaH+spgmtIwj2qgiCAp951EGOaSPPOBSBhDEyQvsEqWHi/1WCkmahONMpKG4Y/ZGaFsFU7/FsiozQ/XG5qGUrkw1dn5RtSPHF0o12LXPDrc5IB8cbj0Cxh5FjWEF1phkSJ9xniFGBKaXBAejrrHSEBRUBplFoAb+g5gq2p1BFSi/FlHYl/51fMJ3j/cII3ZOkBXZUtLCdKbSQ0kvRol3JPLTIZWDnGwh7qadipPEZJjBHp6ZvMfHJMBef1JPfkW6Izx4tnk2REbonSQvbVdHCcafQQkovRYt2JfPQInxW7/JCNVQTg4HD5YaCY/uWbKy6McpOo0eMPVtkhPJJMsPxVMxwvSnMkNJLMaNdyewJh+LyMTDaPLXWq1SB8ipVMLhuWL7rYN10fZPph5IN6UJG6J8kRTz1s/A3nJZuUwYFJ2LPMiiSrEuToeHmPjI17+jYIyMM/LhLibgoK+G3Jj2dKMUXg9+a9/lEBw/11eSwUE0Fy62OvFs/c3CxwwPuBEA9l/u8H1KUVskIMypCHMGrJZ6NDhAIoUkEkuKLEahdy9xpKSmSQTfyilRzi/EnehO1WTLCzglzCA3UYSYWYhatxMxbijkuh0XyFuLookEUycbDlmy4R2XjH8xhRyifMEUMZQ0GmdNK9uaSJXtz3jJMN1goMtpDIk1dtw4uzKiCC4BnM8qAYztgdESMkv5mhJETpo6prL+85RSHJps04mLr6xd2urwZHG8qdlOjUtcgGWHhBya5lrLMgpxJD85K8cUY4Mz76KwLiDrLfUVq79UQefoRq05/gAPDx4iZ1HGoGfRvxmqzZIQdFSeO4dYSbmSARHhSsa4UX4xEeOb3ibZFshEenJHak2ecJlm/qPuKWJPqGr6DGdJl6+le2YpLT9kC9/o0GrBLRhg6ZR5hdR3QnlTcKcUX45E9b3mn5w8UqcxBmb03BKQDwbROQ3SwKbd0G+vgjXJEzZsCr1g5ZfrYyhrQ24plQiLfiY7NRalUQsBrVflW810BD7z5iWKBYRxWk1/uXoAm1793BbrcfeR5Xqo+ae+SVPZBJOd4DIud7PyZRrLUWKJ9lsf0LGVnm4Tx6GzPzNl6s9kW4Ef85v0FY587dvZ+rUAwLF/mRSsNmmHJZMkxdpXEBf+7kB1P2iNE2+r2J+YktBoioTwDYX7LA+1cGBUHSwsG9YKDenkMaf4lUUxXvcVNnveRNLIqO3F1XvvbJ2hR7e4N7KIEetPUvV17Yd5sYNv1rl7SFcSUR0fhUqmqoNDfHhQvt0sebMjFL35pu+48tP21724N3vIqHzwGgFpXhYDRQeC1/xcQHrfJS98IUrftDzruyMQCBeG3P0La+uuHZL+jj6rofEgugX69T6oI8QF8Hin85UupcuByt6dShoB/AIJkXEtdMgAA</data>
-        <document_id display_value="Created 2025-02-09 11:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
+        <document_id display_value="Created 02-09-2025 13:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
         <field>flow_structure</field>
         <length>2116</length>
         <position>0</position>
@@ -6808,7 +6895,7 @@
     </sys_flow_compiled_flow_chunk>
     <sys_flow_compiled_flow_chunk action="INSERT_OR_UPDATE">
         <data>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</data>
-        <document_id display_value="Created 2025-02-09 11:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
+        <document_id display_value="Created 02-09-2025 13:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
         <field>instructions</field>
         <length>4020</length>
         <position>0</position>
@@ -6818,7 +6905,7 @@
     </sys_flow_compiled_flow_chunk>
     <sys_flow_compiled_flow_chunk action="INSERT_OR_UPDATE">
         <data>H4sIAAAAAAAA/6tWyswrLikqTS7JzM/zTAnJD0rNzS9L9U6tdEosSc5QsqqurQUAOtk80SQAAAA=</data>
-        <document_id display_value="Created 2025-02-09 11:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
+        <document_id display_value="Created 02-09-2025 13:52:07">545991727aaf5a10f342c0b69bb2df15</document_id>
         <field>runtime_value_metadata</field>
         <length>76</length>
         <position>0</position>
@@ -6830,6 +6917,7 @@
     <sys_pd_trigger_instance action="INSERT_OR_UPDATE">
         <label/>
         <name/>
+        <playbook_inputs/>
         <process_definition display_value="Parking Request Review Process">01a419b23b6f5a10db9a118aa4e45a61</process_definition>
         <sys_created_by>david.bourland</sys_created_by>
         <sys_created_on>2025-02-09 19:33:09</sys_created_on>
@@ -6882,6 +6970,7 @@
         <on_delete>false</on_delete>
         <on_insert>true</on_insert>
         <on_update>false</on_update>
+        <published_version/>
         <run_flow_in>background</run_flow_in>
         <run_on_extended>false</run_on_extended>
         <run_when_setting>both</run_when_setting>
@@ -6895,9 +6984,46 @@
         <sys_id>c45991723baf5a10db9a118aa4e45a10</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_overrides/>
-        <sys_scope display_value="XX Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
         <sys_updated_by>david.bourland</sys_updated_by>
         <sys_updated_on>2025-02-09 19:52:06</sys_updated_on>
         <table>x_snc_xx_parking_0_parking_request</table>
+        <trigger_definition/>
     </sys_flow_record_trigger>
+    <sys_pd_process_definition action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <description>Create a playbook</description>
+        <designer_state>{"diagram":{"hiddenElements":{"edges":{}}}}</designer_state>
+        <engine_major_version/>
+        <label>Parking Request Review Process</label>
+        <name>parking_request_review_process</name>
+        <now_assist_prompt>Create a playbook. There are 4 stages: First is Approval, Print Pass, Update Operator, then Complete Request happens at the end. After approval is complete, Print Pass and Update Operator can happen in parallel. Within Approval, first the submitting employee's manager needs to approve the access request, then the submitting employees department head approves the request. In Print Pass 3 things happen one after the other: first a pass needs to be printed, then the employee needs to be notified, then wait for employee pickup. In Update Operator an email needs to be sent to the operator, then wait for confirmation the operator has processed the new parking request. In Complete Request the park request record needs to be marked complete</now_assist_prompt>
+        <permission/>
+        <process_type/>
+        <restartable>RESTARTABLE_FALSE</restartable>
+        <run_on_pad_engine>false</run_on_pad_engine>
+        <run_strategy>run_once</run_strategy>
+        <run_strategy_on_process_definition>false</run_strategy_on_process_definition>
+        <schema_version>2</schema_version>
+        <snapshot display_value="parking_request_review_process">d05991723baf5a10db9a118aa4e45a12</snapshot>
+        <start_non_blocking>true</start_non_blocking>
+        <status>published</status>
+        <sync_state>COMPLETE</sync_state>
+        <synced_on/>
+        <sys_class_name>sys_pd_process_definition</sys_class_name>
+        <sys_created_by>david.bourland</sys_created_by>
+        <sys_created_on>2025-02-09 19:32:20</sys_created_on>
+        <sys_id>01a419b23b6f5a10db9a118aa4e45a61</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Parking Request Review Process</sys_name>
+        <sys_package display_value="Parking Request Management" source="x_snc_xx_parking_0">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Parking Request Management">cf7ec9f23b2f5a10db9a118aa4e45a99</sys_scope>
+        <sys_update_name>sys_pd_process_definition_01a419b23b6f5a10db9a118aa4e45a61</sys_update_name>
+        <sys_updated_by>david.bourland</sys_updated_by>
+        <sys_updated_on>2025-02-09 20:51:02</sys_updated_on>
+        <view_type>DIAGRAM</view_type>
+    </sys_pd_process_definition>
+    <sys_translated_text action="delete_multiple" query="documentkey=01a419b23b6f5a10db9a118aa4e45a61"/>
 </record_update>
